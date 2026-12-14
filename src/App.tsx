@@ -182,6 +182,7 @@ export default function App() {
 
         <footer className="text-sm text-white/60">
           Dane: <a className="underline" href="https://open-meteo.com/">Open-Meteo</a>. Procent przy dniu to szansa opadów.
+         <p>Paweł Ziółkowski © 2026</p>
         </footer>
       </main>
     </div>
