@@ -2,7 +2,7 @@
 
 Aplikacja pokazuje aktualną pogodę, wykres temperatury na 24 godziny i prognozę na 7 dni dla dowolnej miejscowości. Dane pochodzą z [Open-Meteo](https://open-meteo.com/) (bez klucza API).
 
-**Demo:** _dodaj link po wdrożeniu_
+**Demo:** https://w3eng.github.io/weather-dashboard
 
 ## Funkcje
 
