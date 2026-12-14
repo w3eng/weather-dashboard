@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Bricolage Grotesque", system-ui, sans-serif;
+
+  /* ciepłe, żółtawe zielenie */
+  --color-leaf-700: #0ba803;
+  --color-leaf-800: #0aa100;
+  --color-leaf-900: #0bac08;
+  --color-leaf-950: #0aa400;
+  --color-sage-700: #02a009;
+  --color-sage-800: #00ac0a;
+  --color-mist-700: #0aa209;
+  --color-pine-800: #04af01;
+  --color-pine-900: #09a90f;
+  --color-pine-950: #0faa04;
+}
